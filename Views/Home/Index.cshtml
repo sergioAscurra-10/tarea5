@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Página de Inicio - Botánica Perú";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Bienvenido a Botánica Perú</h1>
+    <p class="lead">Explora la rica y diversa flora originaria de Perú.</p>
+    
+    <div class="my-5">
+        <img src="~/images/planta-bienvenida.jpg" 
+             class="img-fluid rounded shadow" 
+             alt="Planta representativa de Perú" 
+             style="max-height: 400px;" />
+    </div>
+
+    <p>
+        Nuestra colección incluye más de 50 especímenes documentados, desde la Maca de los Andes hasta la Uña de Gato de la Amazonía.
+    </p>
+
+    <div class="d-grid gap-2 col-6 mx-auto mt-4">
+        <!-- 
+            ESTE ES EL ENLACE CLAVE:
+            Lleva al usuario desde la página de inicio (Home/Index)
+            a tu nueva lista de plantas (Plantas/Index).
+        -->
+        <a asp-action="Index" asp-controller="Plantas" class="btn btn-primary btn-lg">
+            Ver la Colección Completa de Plantas
+        </a>
+    </div>
+</div>
+
+<!-- 
+    No olvides crear la carpeta wwwroot/images y poner ahí una imagen 
+    llamada planta-bienvenida.jpg o cambia la ruta a una que exista.
+-->

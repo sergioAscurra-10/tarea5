@@ -1,0 +1,37 @@
+@model BotanicaPeru.Models.Planta
+
+@{
+    ViewData["Title"] = Model.Nombre;
+}
+
+<div class="container mt-4">
+    <h1 class="display-5">@Model.Nombre</h1>
+    <p class="lead text-muted fst-italic">@Model.Especie</p>
+    <hr />
+
+    <div class="row">
+        <!-- Columna para la Imagen -->
+        <div class="col-md-5 mb-4">
+            <img src="@Model.ImagenUrl" alt="Imagen de @Model.Nombre" class="img-fluid rounded shadow-lg" />
+        </div>
+        
+        <!-- Columna para los Detalles -->
+        <div class="col-md-7">
+            <h3>Detalles de la Planta</h3>
+            <dl class="row">
+                <dt class="col-sm-4">Origen</dt>
+                <dd class="col-sm-8">@Model.Origen</dd>
+
+                <dt class="col-sm-4">Altura Máxima</dt>
+                <dd class="col-sm-8">@Model.AlturaMaxima?.ToString("0.00") metros</dd>
+
+                <dt class="col-sm-4">Notas</dt>
+                <dd class="col-sm-8">@Model.Notas</dd>
+            </dl>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <a asp-action="Index" class="btn btn-secondary">← Volver a la lista</a>
+    </div>
+</div>
